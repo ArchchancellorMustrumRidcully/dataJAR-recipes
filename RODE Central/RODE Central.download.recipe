@@ -5,7 +5,7 @@
     <key>Description</key>
     <string>Downloads the latest version of RODE Central.</string>
     <key>Identifier</key>
-    <string>com.github.data-JAR.download.RODE Central</string>
+    <string>com.github.dataJAR-recipes.download.RODE Central</string>
     <key>Input</key>
     <dict>
         <key>NAME</key>
