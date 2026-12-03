@@ -5,7 +5,7 @@
     <key>Description</key>
     <string>Downloads the latest version of RODE Central and imports it into Munki.</string>
     <key>Identifier</key>
-    <string>com.github.dataJAR-recipes.munki.RODE Central</string>
+    <string>com.github.ArchchancellorMustrumRidcully.download.RODE Central</string>
     <key>Input</key>
     <dict>
         <key>NAME</key>
