@@ -35,7 +35,7 @@
     <key>MinimumVersion</key>
     <string>2.7</string>
     <key>ParentRecipe</key>
-    <string>com.github.ArchchancellorMustrumRidcully.download.RODE Central</string>
+    <string>com.github.dataJAR-recipes.download.RODE Central</string>
     <key>Process</key>
     <array>
         <dict>
