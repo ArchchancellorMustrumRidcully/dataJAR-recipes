@@ -18,7 +18,7 @@ Create, review, and fix AutoPkg recipes following dataJAR-recipes conventions.
 ## Prerequisites
 
 - AutoPkg installed, with `/usr/local/autopkg/python` available for the linter.
-- Claude Code permission rules for the routine commands these skills run (inspection, linting, read-only `gh`; git reads need no rule). Without them you will be prompted for each command. Copy the list from [references/permissions.md](references/permissions.md) into your settings before you start.
+- Claude Code permission rules for the routine commands these skills run (inspection, linting, read-only `gh pr` and `gh run`; git reads need no rule). Without them you will be prompted for each command. Copy the list from [references/permissions.md](references/permissions.md) into your settings before you start. When a command prompts you, see "When Claude prompts you" in that file (and the "Bash index reads" bullet for the skill's own `python3` step).
 
 ## Information Gathering
 
@@ -369,6 +369,7 @@ This repository uses a `.pre-commit-config.yaml` with [pre-commit-macadmin](http
 - **check-autopkg-recipes** — validates recipe structure and enforces the `com.github.dataJAR-recipes.` identifier prefix
 - **forbid-autopkg-overrides** — prevents override files from being committed
 - **forbid-autopkg-trust-info** — prevents trust info from being committed
+- **autopkg-linters** — runs the AutoPkg Linters suite on the changed recipe files (skipped with a warning if AutoPkg isn't installed). It **fixes recipes in place**, so the first run may report files as modified: review the changes, re-stage them and re-run until it passes.
 
 **Ensure pre-commit is installed and hooks are active:**
 ```zsh
